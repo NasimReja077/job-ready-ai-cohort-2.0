@@ -1,0 +1,54 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background-color: black;
+    color: white;
+}
+
+/* .box {
+    height: 300px;
+    width: 300px;
+    background-color: red;
+    margin-bottom: 1rem;
+}
+
+#app{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+/* .heading {
+    overflow: hidden;
+}
+
+h1{
+    font-size: 10rem;
+    line-height: 0.9;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+span{
+    display: inline-block;
+} */
+
+/* Timeline */
+
+
+.box .box1, .box2, .box3 {
+    height: 300px;
+    width: 300px;
+    margin-bottom: 1rem;
+}
+
+.box{
+    background-color: red;
+}
