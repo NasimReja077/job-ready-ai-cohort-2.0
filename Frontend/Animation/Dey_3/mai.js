@@ -39,3 +39,73 @@ import "./style.css";
 // })
 
 // Timeline
+
+
+// gsap.to(".box", {
+//     x: 1200,
+//     duration: 1.3,
+//     ease: "power4.out",
+//     delay: 0.6,
+// });
+
+
+// gsap.to(".box1", {
+//     x: 1200,
+//     duration: 1.3,
+//     ease: "power4.out",
+//     delay: 1.9,
+// });
+
+
+// const t1 = gsap.timeline();
+
+// t1.to(".box", {
+//     x: 1200,
+//     duration: 1.3,
+//     ease: "power4.out",
+//     delay: 0.6,
+// }).to(".box1", {
+//     x: 1200,
+//     duration: 1.3,
+//     ease: "power4.out",
+// }).to(".box2", {
+//     x: 1200,
+//     duration: 1.3,
+//     ease: "power4.out",
+// }).to(".box3", {
+//     x: 1200,
+//     duration: 1.3,
+//     ease: "power4.out",
+// });
+
+
+// position parameter 
+
+const t1 = gsap.timeline();
+
+t1.to(".box", {
+    x: 1200,
+    duration: 1.3,
+    ease: "power4.out",
+    delay: 0.6,
+}).to(".box1", {
+    x: 1200,
+    duration: 1.3,
+    ease: "power4.out",
+}, 
+// "nasim",
+).to(".box2", {
+    x: 1200,
+    duration: 1.3,
+    ease: "power4.out",
+}, 
+// "<0.4",
+// "+=0.3",
+).to(".box3", {
+    x: 1200,
+    duration: 1.3,
+    ease: "power4.out",
+},
+// "nasim",
+"nasim-=0.3", 
+);

@@ -52,3 +52,18 @@ span{
 .box{
     background-color: red;
 }
+
+.box1{
+    background-color: rgb(94, 255, 0);
+}
+
+.box2{
+    background-color: rgb(0, 85, 255);
+}
+
+.box3{
+    background-color: rgba(244, 205, 244, 0.896);
+}
+
+
+/* position parameter  */
