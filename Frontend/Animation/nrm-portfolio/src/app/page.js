@@ -1,11 +1,14 @@
-import Image from "next/image";
+"use client";
+
+import InfiniteCarousel from "@/components/InfiniteCarousel";
+import TextReveal from "@/components/TextReveal";
+import { projects } from "@/data/projects";
+import { useRef } from "react";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main>
-        <h1 className="bg-sky-500">Hi ther</h1>
-      </main>
-    </div>
+    <main className="h-screen flex items-center w-full">
+      <InfiniteCarousel projects={projects} />
+    </main>
   );
 }
